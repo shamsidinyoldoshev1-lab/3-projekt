@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    color: inherit;
+    list-style: none;
+}
+
+body{
+    background-color: black !important;
+    color: white;
+}
+
+header{
+    display: flex;
+    height: 70px;
+    align-items: center;
+    background-color: #272C3D;
+}
+
+.na:focus{
+    color: orange;
+}
+
+.nav{
+    margin-left: 30px;
+}
+
+.nav ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav a{
+    color: white;
+}
+
+.controls{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.controls_input{
+    width: 241px;
+    height: 30px;
+    position: relative;
+    background-color: #404864;
+    color: white;   
+    margin-left: 620px;
+}
+
+.controls_img{
+    position: absolute;
+    margin: 2px 829px;
+}
+
+select{
+    width: 165px;
+    height: 30px;
+    color: white;
+    margin-left: 50px;
+    background-color: #00000080;
+}
+
+.bg_img{
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(./assets/img/Bg.png);
+}
+
+.carousel-inner{
+    width: 100px;
+    object-fit: cover;
+}
+
+.h3_img_p{
+    width: 1421px;
+    height: 1000px;
+    margin-left: 50px;
+    background-color: #1B1E27;
+}
+
+.p{
+    font-size: 14px;
+    padding-left: 17px;
+    color: #BFBFBF;
+}
+
+h3{
+    padding-top: 61px;
+    color: #FFFFFF;
+    font-size: 24px;
+}
+
+.img_p{
+    display: flex;
+    margin-top: 30px;
+}
+
+.section2 h1{
+    margin-left: 600px;
+}
+
+.section3{
+    margin: 0 345px;
+}
+.section3 p {
+    width: 323px;
+}
+
+.section3 h3{
+ color: white;
+}
+
+.h3{
+    padding-top: 142px;
+}
+
+footer{
+    height: 70px;
+    background-color: #272C3D;
+}
+
+.footer_img{
+    align-items: center;
+}
+
+.footer_div{
+    display: flex;
+    align-items: center;
+}
+
+.nav1{
+    display: flex;
+    gap: 30px;
+    margin-left: 950px;
+}
+
+.na{
+    padding-top: 21px;
+    text-decoration: none !important;
+    color: inherit;
+}
+
+.ul a:focus{
+    color: orange;
+}
+
+.nav1 ul{
+    color: white;
+}
+
+.ul a{
+    margin-left: 0px;
+    margin-top: -40px;
+    gap: 30px;
+    text-decoration: none !important;
+    color: inherit;
+}
+
+.ul a:focus{
+    column-rule: orange;
+}
+
+.an{
+    padding-top: 60px;
+}
+
+.footer_img{
+    margin-left: 47px;
+    margin-top: 22px;
+}
+
+.a :focus{
+    color: #FF9C28;
+    transform: 0.5s;
+}
+
+.nav1 ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.section2{
+    color: white;
+}
+.carousel{
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.carousel img{
+    margin: 0 auto;
+    width: 500px;
+}
